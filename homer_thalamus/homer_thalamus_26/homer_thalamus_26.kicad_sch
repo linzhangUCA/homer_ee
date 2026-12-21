@@ -8794,7 +8794,7 @@
 		(uuid "5069ddbc-357e-4355-aaa5-a8f551963b7a")
 	)
 	(label "RMEN"
-		(at 193.04 72.39 0)
+		(at 193.04 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8924,7 +8924,7 @@
 		(uuid "6eaba787-5819-4803-828c-ffe0d45f29c6")
 	)
 	(label "RMC2"
-		(at 193.04 80.01 0)
+		(at 193.04 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9094,7 +9094,7 @@
 		(uuid "9d507609-a820-4ac3-9e87-451a1c0e6633")
 	)
 	(label "RMC1"
-		(at 193.04 77.47 0)
+		(at 193.04 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9124,7 +9124,7 @@
 		(uuid "a46d6ef9-bb48-47fb-afed-157a64315177")
 	)
 	(label "RMPH"
-		(at 193.04 74.93 0)
+		(at 193.04 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
