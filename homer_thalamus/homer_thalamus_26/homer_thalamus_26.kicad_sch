@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "Homer Thalamus (Relay for Pico)")
-		(date "2026-12-20")
+		(date "2026-12-21")
 		(rev "1")
 		(company "UCA Robotics Engineering")
 	)
@@ -6475,6 +6475,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 114.3) (xy 208.28 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01d1d403-6fd5-4613-9368-7cab496eded9")
+	)
+	(wire
+		(pts
 			(xy 55.88 58.42) (xy 82.55 58.42)
 		)
 		(stroke
@@ -7555,6 +7565,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 119.38) (xy 208.28 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "787ac414-6445-43ea-8598-9dd02f9bd64a")
+	)
+	(wire
+		(pts
 			(xy 58.42 43.18) (xy 58.42 50.8)
 		)
 		(stroke
@@ -7735,6 +7755,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 116.84) (xy 201.93 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c232bd0-b03e-4bf6-9c3b-ad4042c62cbc")
+	)
+	(wire
+		(pts
 			(xy 55.88 38.1) (xy 82.55 38.1)
 		)
 		(stroke
@@ -7772,6 +7802,16 @@
 			(type default)
 		)
 		(uuid "8f04bbb0-fbc8-4d98-8248-f702310856a7")
+	)
+	(wire
+		(pts
+			(xy 198.12 121.92) (xy 208.28 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f6965c3-42dd-447e-a2ce-5c79b5bd9952")
 	)
 	(polyline
 		(pts
@@ -8255,6 +8295,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 116.84) (xy 201.93 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e345b5a4-016f-4766-a555-a68341e6394b")
+	)
+	(wire
+		(pts
 			(xy 236.22 140.97) (xy 236.22 143.51)
 		)
 		(stroke
@@ -8603,6 +8653,16 @@
 		)
 		(uuid "1d2c1471-793a-4161-8f1a-c3b92fe4f9a8")
 	)
+	(label "GP28"
+		(at 208.28 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1d4e03cd-3621-42d9-913c-a3752ec1732b")
+	)
 	(label "ID_SCL"
 		(at 82.55 60.96 180)
 		(effects
@@ -8802,6 +8862,16 @@
 			(justify right bottom)
 		)
 		(uuid "6638ca0d-5409-4e89-aef0-b0f245a25578")
+	)
+	(label "ADC_VREF"
+		(at 208.28 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6864cb45-33a3-4412-843b-d1b2d5baeca6")
 	)
 	(label "LMPH"
 		(at 12.7 167.64 0)
@@ -9213,6 +9283,16 @@
 		)
 		(uuid "ca1a1cd7-6a67-482d-9d39-1db438e69318")
 	)
+	(label "GP27"
+		(at 208.28 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cd8c6cb2-041e-494d-b0a4-6afc567af775")
+	)
 	(label "GP1"
 		(at 165.1 116.84 0)
 		(effects
@@ -9293,6 +9373,16 @@
 		)
 		(uuid "dab0e6a0-9fd1-4895-a905-38c80a485739")
 	)
+	(label "GP28"
+		(at 264.16 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dd99a280-f333-4797-be0d-d3a13fc8aaf0")
+	)
 	(label "TRIG"
 		(at 193.04 85.09 0)
 		(effects
@@ -9312,6 +9402,16 @@
 			(justify right bottom)
 		)
 		(uuid "dfaf10bb-fd94-49d8-8d0a-449c7eb7abf7")
+	)
+	(label "GP27"
+		(at 264.16 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3ee5c23-1087-410a-978c-4a5d21b2c294")
 	)
 	(label "RED"
 		(at 201.93 163.83 0)
@@ -10521,7 +10621,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 228.6 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10972,10 +11072,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2959aebc-c5f9-4019-b0cb-0a83c6fce038")
 		(property "Reference" "U1"
-			(at 38.9733 156.21 0)
+			(at 38.354 154.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10985,8 +11084,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 31.75 167.64 0)
+		(property "Value" "DRV8874Carrier"
+			(at 46.482 156.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10995,7 +11094,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "POLOLU-4035:DRV8874_Carrier"
 			(at 31.75 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -11415,10 +11514,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "386730c9-4c50-4841-b9c2-ad5e2f767bfb")
 		(property "Reference" "U2"
-			(at 88.5033 165.1 0)
+			(at 87.376 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11428,8 +11526,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 81.28 176.53 0)
+		(property "Value" "DRV8874Carrier"
+			(at 95.25 165.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11438,7 +11536,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "POLOLU-4035:DRV8874_Carrier"
 			(at 81.28 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -11719,6 +11817,93 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 193.04 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e29469d-f1d6-4294-b0e9-5715bece91fb")
+		(property "Reference" "J11"
+			(at 191.77 119.3801 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SPARE_ADC"
+			(at 199.644 110.744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 193.04 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 193.04 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4f96d921-9e5f-40d4-953e-308293b04e7a")
+		)
+		(pin "4"
+			(uuid "5711dc55-7f00-44c5-81fe-817ac73a3349")
+		)
+		(pin "2"
+			(uuid "40534983-0f84-44fa-8352-d28425e82064")
+		)
+		(pin "1"
+			(uuid "42ab8ffc-7999-46d7-ae5c-c0b66d8dca87")
+		)
+		(instances
+			(project "homer_thalamus_26"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 228.6 138.43 0)
 		(unit 1)
@@ -11749,7 +11934,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 228.6 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11822,7 +12007,7 @@
 				)
 			)
 		)
-		(property "Value" "MotA"
+		(property "Value" "Conn_LM"
 			(at 20.955 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12469,7 +12654,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 228.6 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13378,6 +13563,81 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 201.93 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9575228e-4d1d-4ca0-acf2-c9b4c90d0759")
+		(property "Reference" "#PWR036"
+			(at 201.93 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 202.0443 130.0544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 201.93 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ca6dd39-d9b8-4b9c-94e6-cfd27e689d4f")
+		)
+		(instances
+			(project "homer_thalamus_26"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 179.07 163.83 0)
 		(unit 1)
 		(body_style 1)
@@ -13476,7 +13736,7 @@
 				)
 			)
 		)
-		(property "Value" "MotB"
+		(property "Value" "Conn_RM"
 			(at 74.295 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
